@@ -6,7 +6,7 @@ Source of the Cho lab website at <https://yuehryancho.github.io/lab/>: one bilin
 
 ```
 index.html               the whole site: styles, content, and the language toggle
-img/                     hero, portraits, research summary, recruiting posters (WebP)
+img/                     hero, portraits, research summary, recruiting posters, course tree (WebP)
 gallery/                 Lab life photos, numbered NN-short-name.webp
 og-card.jpg              link preview card (1200 × 630)
 favicon-*.png, apple-touch-icon.png
