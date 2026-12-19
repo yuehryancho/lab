@@ -64,16 +64,12 @@
 *{box-sizing:border-box;margin:0;padding:0}
 :root{
   color-scheme:light dark;
-  --g:#6E757C;--gt:#6E757C;--gl:#EEF0F2;--gm:#4F555B;--gd:#3A3F45;--glow:rgba(110,117,124,.15);--ring:rgba(110,117,124,.25);
+  --g:#1D9E75;--gl:#E1F5EE;--gm:#0F6E56;
   --tx:#1a1a1a;--mu:#555;--bg:#fff;--bg2:#f7f7f5;
   --bd:rgba(0,0,0,0.1);
   --serif:'Playfair Display','Noto Serif TC',Georgia,serif;
   --sans:'IBM Plex Sans','Noto Sans TC',system-ui,sans-serif
 }
-/* SECTION TONES: research green, teaching purple, outreach orange, everything else grey */
-.tone-green{--g:#1D9E75;--gt:#1D9E75;--gl:#E1F5EE;--gm:#0F6E56;--gd:#085041;--glow:rgba(29,158,117,.15);--ring:rgba(29,158,117,.25)}
-.tone-purple{--g:#7C5CC4;--gt:#7C5CC4;--gl:#EFEAF9;--gm:#5B3FA3;--gd:#3F2A78;--glow:rgba(124,92,196,.15);--ring:rgba(124,92,196,.25)}
-.tone-orange{--g:#E57B32;--gt:#B5561B;--gl:#FCEBDD;--gm:#A84A14;--gd:#7A3510;--glow:rgba(229,123,50,.15);--ring:rgba(229,123,50,.25)}
 body{font-family:var(--sans);color:var(--tx);background:var(--bg)}
 /* Adjust Chinese line-height when in zh mode */
 html[lang="zh-Hant"] body{line-height:1.7}
@@ -82,12 +78,12 @@ html[lang="zh-Hant"] body{line-height:1.7}
 /* NAV */
 nav{display:flex;align-items:center;justify-content:space-between;padding:.8rem 2rem;border-bottom:.5px solid var(--bd);position:sticky;top:0;background:var(--bg);z-index:10}
 .nav-wordmark{display:flex;align-items:center;gap:12px}
-.nav-y{font-family:var(--serif);font-size:30px;color:var(--gt);font-style:italic;font-weight:400;line-height:.9;display:inline-block}
+.nav-y{font-family:var(--serif);font-size:30px;color:var(--g);font-style:italic;font-weight:400;line-height:.9;display:inline-block}
 .nav-name{font-family:var(--serif);font-size:16px;font-weight:700;color:var(--tx);line-height:1}
 .nav-links{display:flex;gap:.3rem;list-style:none;align-items:center}
 .nav-links a{font-size:12px;color:var(--mu);text-decoration:none;padding:5px 10px;border-radius:6px;transition:all .15s}
 .nav-links a:hover,.nav-links a:focus{color:var(--tx);background:var(--bg2)}
-.lang-btn{font-family:var(--sans);font-size:11px;font-weight:500;padding:4px 10px;border-radius:6px;background:var(--gl);color:var(--gd);border:.5px solid var(--g);cursor:pointer;margin-left:6px;transition:all .15s;line-height:1}
+.lang-btn{font-family:var(--sans);font-size:11px;font-weight:500;padding:4px 10px;border-radius:6px;background:var(--gl);color:#085041;border:.5px solid var(--g);cursor:pointer;margin-left:6px;transition:all .15s;line-height:1}
 .lang-btn:hover{background:var(--g);color:#fff}
 
 /* PAGE SECTIONS */
@@ -98,26 +94,26 @@ nav{display:flex;align-items:center;justify-content:space-between;padding:.8rem 
 
 /* HERO */
 .hero{padding:5rem 2rem 4rem;display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center;border-bottom:.5px solid var(--bd)}
-.hero-eyebrow{display:inline-flex;align-items:center;gap:7px;font-size:11px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--gd);margin-bottom:1.4rem;white-space:nowrap;max-width:100%;overflow:hidden}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:7px;font-size:11px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:#085041;margin-bottom:1.4rem;white-space:nowrap;max-width:100%;overflow:hidden}
 .eyebrow-line{width:20px;height:1px;background:var(--g)}
 h1{font-family:var(--serif);font-size:44px;line-height:1.1;letter-spacing:-.5px;margin-bottom:1.2rem}
-h1 em{font-style:italic;color:var(--gt)}
+h1 em{font-style:italic;color:var(--g)}
 html[lang="zh-Hant"] h1{font-size:38px;line-height:1.25;letter-spacing:0}
 .hero-sub{font-size:14px;color:var(--mu);line-height:1.85;margin-bottom:1.8rem;max-width:400px}
 /* OOPS: program name, kept in English in both languages */
 .hero-oops{font-family:var(--serif);font-style:italic;font-size:19px;line-height:1.4;color:var(--tx);margin:-.5rem 0 1.1rem}
-.hero-oops span{color:var(--gt)}
+.hero-oops span{color:var(--g)}
 .cta-row{display:flex;gap:10px;flex-wrap:wrap}
 .btn-p{font-family:var(--sans);font-size:12px;font-weight:500;padding:9px 18px;border-radius:8px;cursor:pointer;background:var(--g);color:#fff;border:none;text-decoration:none;display:inline-block;transition:background .2s}
 .btn-p:hover{background:var(--gm)}
-.btn-o{font-family:var(--sans);font-size:12px;font-weight:500;padding:9px 18px;border-radius:8px;background:transparent;color:var(--gt);border:1px solid var(--g);text-decoration:none;display:inline-block;transition:all .2s}
+.btn-o{font-family:var(--sans);font-size:12px;font-weight:500;padding:9px 18px;border-radius:8px;background:transparent;color:var(--g);border:1px solid var(--g);text-decoration:none;display:inline-block;transition:all .2s}
 .btn-o:hover{background:var(--gl)}
 /* HERO METRICS - upgraded for actual hero presence */
 .hero-right{display:flex;flex-direction:column;gap:14px}
 
 /* Primary metric - the featured news */
 .metric-primary{background:var(--gl);border-radius:14px;padding:1.7rem 1.8rem;border-left:4px solid var(--g);position:relative;overflow:hidden}
-.metric-primary::before{content:"";position:absolute;top:-30px;right:-30px;width:90px;height:90px;background:radial-gradient(circle,var(--glow) 0%,transparent 70%);border-radius:50%}
+.metric-primary::before{content:"";position:absolute;top:-30px;right:-30px;width:90px;height:90px;background:radial-gradient(circle,rgba(29,158,117,.15) 0%,transparent 70%);border-radius:50%}
 .metric-primary-num{font-family:var(--serif);font-style:italic;font-size:60px;font-weight:700;color:var(--gm);line-height:1;letter-spacing:-.02em;position:relative}
 .metric-primary-label{font-size:13px;color:var(--gm);margin-top:10px;line-height:1.5;font-weight:500;position:relative;max-width:90%}
 
@@ -125,7 +121,7 @@ html[lang="zh-Hant"] h1{font-size:38px;line-height:1.25;letter-spacing:0}
 .metric-secondary{background:var(--bg2);border-radius:14px;padding:1.3rem 1.6rem;border-left:3px solid var(--g)}
 
 /* TYPOGRAPHY */
-.sl{font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:var(--gt);font-weight:500;margin-bottom:.6rem;display:flex;align-items:center;gap:8px}
+.sl{font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:var(--g);font-weight:500;margin-bottom:.6rem;display:flex;align-items:center;gap:8px}
 .sl::after{content:'';flex:1;height:.5px;background:var(--bd)}
 h2{font-family:var(--serif);font-size:28px;line-height:1.2;margin-bottom:.8rem}
 h3{font-family:var(--serif);font-size:19px;line-height:1.25;margin-bottom:.5rem}
@@ -134,24 +130,24 @@ p{font-size:14px;color:var(--mu);line-height:1.85;margin-bottom:.7rem}
 
 /* ABOUT */
 .about-grid{display:grid;grid-template-columns:100px 1fr;gap:2rem;align-items:start;margin-top:1.5rem}
-.avatar{width:90px;height:90px;border-radius:50%;overflow:hidden;background:var(--gl);display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:48px;font-weight:400;color:var(--gt);font-style:italic;line-height:1;flex-shrink:0}
+.avatar{width:90px;height:90px;border-radius:50%;overflow:hidden;background:var(--gl);display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:48px;font-weight:400;color:var(--g);font-style:italic;line-height:1;flex-shrink:0}
 .avatar img{width:100%;height:100%;object-fit:cover;display:block}
 .about-role{font-size:13px;color:var(--mu);margin-bottom:.6rem}
 
 /* RESEARCH THEMES */
 .theme-block{margin-bottom:2rem;padding-left:1rem;border-left:2px solid var(--gl)}
 .concept{background:var(--bg2);border-radius:8px;padding:.9rem 1rem;margin:.8rem 0;border-left:2px solid var(--g)}
-.concept-lbl{font-size:10px;text-transform:uppercase;letter-spacing:.1em;color:var(--gt);font-weight:500;margin-bottom:4px}
+.concept-lbl{font-size:10px;text-transform:uppercase;letter-spacing:.1em;color:var(--g);font-weight:500;margin-bottom:4px}
 
 /* WELCOME DIRECTIONS */
 .welcome-directions{list-style:none;counter-reset:dir;margin-top:1rem;padding:0}
 .welcome-directions li{counter-increment:dir;position:relative;padding:1rem 1.2rem 1rem 3.5rem;background:var(--bg2);border-left:2px solid var(--g);border-radius:8px;margin-bottom:.6rem;font-size:14px;color:var(--tx);line-height:1.75}
-.welcome-directions li::before{content:counter(dir);position:absolute;left:1rem;top:.9rem;font-family:var(--serif);font-size:22px;font-weight:700;color:var(--gt);line-height:1}
+.welcome-directions li::before{content:counter(dir);position:absolute;left:1rem;top:.9rem;font-family:var(--serif);font-size:22px;font-weight:700;color:var(--g);line-height:1}
 
 /* PI ABOUT EXTENSIONS */
 .pi-block{margin-top:1.8rem}
 .pi-awards{margin-top:1rem;display:grid;grid-template-columns:max-content 1fr;gap:.7rem 1.4rem;font-size:13px}
-.pi-awards dt{color:var(--gt);font-family:var(--serif);font-weight:700;font-size:13px;line-height:1.55;white-space:nowrap}
+.pi-awards dt{color:var(--g);font-family:var(--serif);font-weight:700;font-size:13px;line-height:1.55;white-space:nowrap}
 .pi-awards dd{color:var(--tx);margin:0;line-height:1.55;font-size:13px}
 .pi-awards dd em{color:var(--mu);font-style:normal;font-size:12px;display:block;margin-top:2px}
 .pi-subhead{font-family:var(--serif);font-style:italic;font-size:17px;font-weight:600;color:var(--gm);margin:1.5rem 0 .5rem;letter-spacing:.01em}
@@ -167,7 +163,7 @@ p{font-size:14px;color:var(--mu);line-height:1.85;margin-bottom:.7rem}
 /* LAB NEWS & MEMBERS */
 .recruit-banner{margin:1.2rem 0 1.8rem;text-align:center;padding:.9rem 1rem;background:var(--gl);border-top:1px dashed var(--g);border-bottom:1px dashed var(--g);font-family:var(--serif);font-style:italic;color:var(--gm);font-size:15px;letter-spacing:.02em;line-height:1.5}
 .news-list{margin-top:1rem;display:grid;grid-template-columns:max-content 1fr;gap:.8rem 1.4rem;font-size:13px}
-.news-list dt{color:var(--gt);font-family:var(--serif);font-weight:700;font-size:13px;line-height:1.55;white-space:nowrap}
+.news-list dt{color:var(--g);font-family:var(--serif);font-weight:700;font-size:13px;line-height:1.55;white-space:nowrap}
 .news-list dd{color:var(--tx);margin:0;line-height:1.6;font-size:13px}
 
 /* JOIN US (research methods + opportunities) */
@@ -176,12 +172,12 @@ p{font-size:14px;color:var(--mu);line-height:1.85;margin-bottom:.7rem}
 .opportunity p{font-size:13px;margin-bottom:.5rem;color:var(--mu);line-height:1.7}
 .opportunity ul{font-size:13px;margin:.5rem 0;padding-left:1.2rem;color:var(--mu);list-style:disc}
 .opportunity ul li{margin-bottom:.35rem;line-height:1.65}
-.opportunity ul li::marker{color:var(--gt)}
+.opportunity ul li::marker{color:var(--g)}
 .opportunity ul li strong{color:var(--tx);font-weight:500}
 
 /* LAB LOCATION CARD */
 .loc-card{background:var(--bg2);border-left:3px solid var(--g);border-radius:8px;padding:1.1rem 1.3rem;margin-top:.6rem}
-.loc-card-when{display:inline-block;font-size:10px;color:var(--gt);font-weight:600;text-transform:uppercase;letter-spacing:.1em;margin-left:.5rem;vertical-align:middle}
+.loc-card-when{display:inline-block;font-size:10px;color:var(--g);font-weight:600;text-transform:uppercase;letter-spacing:.1em;margin-left:.5rem;vertical-align:middle}
 .loc-card-addr{font-size:13.5px;color:var(--tx);line-height:1.7;margin:.4rem 0 .5rem;font-family:var(--serif)}
 .loc-card-meta{font-size:12px;color:var(--mu);line-height:1.75}
 .loc-card-meta strong{color:var(--tx);font-weight:500}
@@ -201,13 +197,13 @@ p{font-size:14px;color:var(--mu);line-height:1.85;margin-bottom:.7rem}
 
 /* HOTSPOTS over summary image */
 .hotspot{position:absolute;display:block;border-radius:14px;border:2px solid transparent;transition:all .2s ease;cursor:pointer;text-decoration:none;z-index:2}
-.hotspot:hover,.hotspot:focus{border-color:var(--g);background:var(--glow);box-shadow:0 0 0 3px var(--ring);outline:none}
+.hotspot:hover,.hotspot:focus{border-color:var(--g);background:rgba(29,158,117,.12);box-shadow:0 0 0 3px rgba(29,158,117,.25);outline:none}
 .hotspot::after{content:attr(data-label);position:absolute;top:100%;left:50%;transform:translateX(-50%);margin-top:6px;background:var(--g);color:#fff;padding:4px 10px;border-radius:4px;font-size:11px;font-weight:500;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .2s;line-height:1.3}
 .hotspot:hover::after,.hotspot:focus::after{opacity:1}
 
 .proj{border:.5px solid var(--bd);border-radius:12px;overflow:hidden;background:var(--bg2)}
 .proj-header{padding:1.2rem 1.4rem;border-bottom:.5px solid var(--bd)}
-.proj-num{font-size:10px;text-transform:uppercase;letter-spacing:.1em;color:var(--gt);margin-bottom:4px}
+.proj-num{font-size:10px;text-transform:uppercase;letter-spacing:.1em;color:var(--g);margin-bottom:4px}
 .proj-title{font-family:var(--serif);font-size:17px;line-height:1.25;margin-bottom:3px}
 .proj-sub{font-size:12px;color:var(--mu);font-style:italic}
 .proj-body{padding:1rem 1.4rem 1.2rem}
@@ -216,7 +212,7 @@ p{font-size:14px;color:var(--mu);line-height:1.85;margin-bottom:.7rem}
 .pub em{color:var(--tx);font-style:normal;font-weight:500}
 .pub i{font-style:italic}
 a.doi-link{color:var(--tx);text-decoration:none;border-bottom:1px solid var(--bd);transition:border-color .2s,color .2s}
-a.doi-link:hover{color:var(--gt);border-bottom-color:var(--g)}
+a.doi-link:hover{color:var(--g);border-bottom-color:var(--g)}
 
 /* OUTREACH */
 .out-item{padding:9px 0;border-bottom:.5px solid var(--bd);font-size:13px;color:var(--mu);line-height:1.6}
@@ -244,7 +240,7 @@ a.doi-link:hover{color:var(--gt);border-bottom-color:var(--g)}
 .cc-lbl{font-size:10px;text-transform:uppercase;letter-spacing:.08em;color:var(--mu);margin-bottom:4px}
 .cc-val{font-size:13px;color:var(--tx);font-weight:500}
 footer{text-align:center;padding:1.5rem;font-size:11px;color:var(--mu);border-top:.5px solid var(--bd)}
-footer .footer-y{font-family:var(--serif);font-size:18px;color:var(--gt);font-style:italic;display:inline-block;margin-right:6px;vertical-align:-2px}
+footer .footer-y{font-family:var(--serif);font-size:18px;color:var(--g);font-style:italic;display:inline-block;margin-right:6px;vertical-align:-2px}
 
 /* DARK MODE - follows OS preference */
 @media (prefers-color-scheme: dark){
@@ -252,14 +248,14 @@ footer .footer-y{font-family:var(--serif);font-size:18px;color:var(--gt);font-st
     --bg:#0d1117;--bg2:#161b22;
     --tx:#e6edf3;--mu:#9aa3ad;
     --bd:rgba(255,255,255,0.14);
-    --g:#A9AEB4;--gt:#A9AEB4;--gl:rgba(169,174,180,.16);--gm:#C3C7CC;--gd:#DDE0E3;--glow:rgba(169,174,180,.22);--ring:rgba(169,174,180,.3)
+    --gl:rgba(29,158,117,0.18);
+    --gm:#2DBE8C
   }
-  .tone-green{--g:#1D9E75;--gt:#1D9E75;--gl:rgba(29,158,117,.18);--gm:#2DBE8C;--gd:#6ED5B5;--glow:rgba(46,190,140,.22);--ring:rgba(46,190,140,.3)}
-  .tone-purple{--g:#A891E8;--gt:#A891E8;--gl:rgba(168,145,232,.16);--gm:#BBA8EE;--gd:#D3C6F5;--glow:rgba(168,145,232,.22);--ring:rgba(168,145,232,.3)}
-  .tone-orange{--g:#E57B32;--gt:#E57B32;--gl:rgba(229,123,50,.16);--gm:#F09A5E;--gd:#F6BE93;--glow:rgba(229,123,50,.22);--ring:rgba(229,123,50,.3)}
-  .hero-eyebrow,.lang-btn{color:var(--gd)}
+  .hero-eyebrow,.lang-btn{color:#6ED5B5}
+  .lang-btn{background:rgba(29,158,117,0.18)}
   .lang-btn:hover{background:var(--g);color:var(--bg)}
-  .metric-primary-num,.metric-primary-label{color:var(--gd)}
+  .metric-primary::before{background:radial-gradient(circle,rgba(46,190,140,.22) 0%,transparent 70%)}
+  .metric-primary-num,.metric-primary-label{color:#6ED5B5}
   svg [fill="#1a1a1a"]{fill:var(--tx)}
   svg [fill="#555"]{fill:var(--mu)}
   svg [stroke="#1a1a1a"]{stroke:var(--tx)}
@@ -284,7 +280,7 @@ footer .footer-y{font-family:var(--serif);font-size:18px;color:var(--gt);font-st
 .metric-primary-num{font-size:56px}
 html[lang="zh-Hant"] .metric-primary-num{font-style:normal;font-size:44px;letter-spacing:.02em}
 .metric-primary-link{display:inline-block;position:relative;margin-top:14px;font-family:var(--sans);font-size:13px;font-weight:500;color:var(--gm);text-decoration:none;border-bottom:.5px solid currentColor;transition:color .15s}
-.metric-primary-link:hover{color:var(--gt)}
+.metric-primary-link:hover{color:var(--g)}
 .metric-sys-title{font-size:10px;text-transform:uppercase;letter-spacing:.08em;color:var(--mu);font-weight:500;margin-bottom:11px}
 .metric-systems{display:grid;gap:13px}
 .metric-system-name{font-family:var(--serif);font-size:15px;font-weight:700;color:var(--tx);line-height:1.25}
@@ -332,8 +328,8 @@ html[lang="zh-Hant"] .metric-primary-num{font-style:normal;font-size:44px;letter
   .gal-lb-cap{font-size:11.5px;padding:0 1rem}
 }
 @media (prefers-color-scheme: dark){
-  .metric-primary-link{color:var(--gd)}
-  .metric-primary-link:hover{color:var(--gt)}
+  .metric-primary-link{color:#6ED5B5}
+  .metric-primary-link:hover{color:#8FE5C8}
   .gal-plinth{background:#080b0f}
 }
 @media(prefers-reduced-motion:reduce){
@@ -345,14 +341,14 @@ html[lang="zh-Hant"] .metric-primary-num{font-style:normal;font-size:44px;letter
 .people-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;margin-top:1.2rem}
 .person{background:var(--bg2);border:.5px solid var(--bd);border-radius:12px;padding:1.2rem 1.1rem;display:flex;flex-direction:column;align-items:flex-start;gap:4px}
 .person-open{background:transparent;border:1px dashed var(--g)}
-.person-avatar{width:64px;height:64px;border-radius:50%;overflow:hidden;background:var(--gl);display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:30px;color:var(--gt);line-height:1;margin-bottom:.5rem}
+.person-avatar{width:64px;height:64px;border-radius:50%;overflow:hidden;background:var(--gl);display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:30px;color:var(--g);line-height:1;margin-bottom:.5rem}
 .person-avatar img{width:100%;height:100%;object-fit:cover;display:block}
 .person-name{font-family:var(--serif);font-size:15px;font-weight:700;color:var(--tx);line-height:1.3}
 .person-open .person-name{font-style:italic;font-weight:400;color:var(--gm)}
-.person-role{font-size:12px;color:var(--gt);font-weight:500}
+.person-role{font-size:12px;color:var(--g);font-weight:500}
 .person-note{font-size:12px;color:var(--mu);line-height:1.6;flex:1}
 .person-link{font-size:12px;color:var(--gm);text-decoration:none;border-bottom:.5px solid currentColor;margin-top:.5rem}
-.person-link:hover{color:var(--gt)}
+.person-link:hover{color:var(--g)}
 
 /* JOIN US */
 .skill-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px;margin-top:1rem}
@@ -360,12 +356,12 @@ html[lang="zh-Hant"] .metric-primary-num{font-style:normal;font-size:44px;letter
 .skill h4{font-family:var(--serif);font-size:15px;font-weight:700;margin-bottom:.35rem}
 .skill p{font-size:12.5px;line-height:1.7;margin:0}
 .principles{counter-reset:pr}
-.principles .skill h4::before{counter-increment:pr;content:counter(pr);font-family:var(--serif);font-style:italic;color:var(--gt);margin-right:.5rem}
+.principles .skill h4::before{counter-increment:pr;content:counter(pr);font-family:var(--serif);font-style:italic;color:var(--g);margin-right:.5rem}
 .checklist{list-style:none;margin-top:1rem;padding:0;display:grid;gap:8px}
 .checklist li{position:relative;padding:.8rem 1rem .8rem 2.6rem;background:var(--bg2);border-radius:8px;font-size:13px;color:var(--mu);line-height:1.7}
 .checklist li::before{content:"";position:absolute;left:1rem;top:1.1rem;width:12px;height:12px;border:1.5px solid var(--g);border-radius:3px}
 .checklist li strong{color:var(--tx);font-weight:500}
-.talk-more summary{cursor:pointer;font-size:12px;color:var(--gt);font-weight:500;margin:1.2rem 0 .4rem}
+.talk-more summary{cursor:pointer;font-size:12px;color:var(--g);font-weight:500;margin:1.2rem 0 .4rem}
 .poster-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:1rem}
 .poster-grid picture{display:block}
 @media(max-width:680px){.poster-grid{grid-template-columns:repeat(2,1fr);gap:10px}}
@@ -510,7 +506,7 @@ footer::before{top:0}
     <dt data-en="September 2026" data-zh="2026 年 9 月">September 2026</dt>
     <dd data-en-html="First semester of teaching at NTU: &lt;a href=&quot;#teaching&quot; class=&quot;doi-link&quot;&gt;Introduction of Protein Homeostasis&lt;/a&gt; (BFN5013) and Plant Physiology and Stress Responses (BIOT7035), both taught in English." data-zh-html="在臺大的第一個學期開課：&lt;a href=&quot;#teaching&quot; class=&quot;doi-link&quot;&gt;蛋白質恆定概論&lt;/a&gt;（BFN5013）與植物生理與逆境反應（BIOT7035），皆全英語授課。">First semester of teaching at NTU: <a href="#teaching" class="doi-link">Introduction of Protein Homeostasis</a> (BFN5013) and Plant Physiology and Stress Responses (BIOT7035), both taught in English.</dd>
     <dt data-en="9 July 2026" data-zh="2026 年 7 月 9 日">9 July 2026</dt>
-    <dd data-en-html="New editorial in &lt;i&gt;Frontiers in Plant Science&lt;/i&gt;:&lt;a href=&quot;https://doi.org/10.3389/fpls.2026.1905753&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot; class=&quot;doi-link&quot;&gt;Lipid regulation in plants: a spatiotemporal approach to environmental stress adaptation&lt;/a&gt; (Cho &amp; Lin)." data-zh-html="於 &lt;i&gt;Frontiers in Plant Science&lt;/i&gt; 發表社論：&lt;a href=&quot;https://doi.org/10.3389/fpls.2026.1905753&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot; class=&quot;doi-link&quot;&gt;Lipid regulation in plants: a spatiotemporal approach to environmental stress adaptation&lt;/a&gt;（Cho &amp; Lin）。">New editorial in <i>Frontiers in Plant Science</i>:<a href="https://doi.org/10.3389/fpls.2026.1905753" target="_blank" rel="noopener noreferrer" class="doi-link">Lipid regulation in plants: a spatiotemporal approach to environmental stress adaptation</a> (Cho &amp; Lin).</dd>
+    <dd data-en-html="New editorial in &lt;i&gt;Frontiers in Plant Science&lt;/i&gt;:&lt;a href=&quot;https://doi.org/10.3389/fpls.2026.1905753&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot; class=&quot;doi-link&quot;&gt;Lipid regulation in plants: a spatiotemporal approach to environmental stress adaptation&lt;/a&gt; (Cho &amp; Lin)." data-zh-html="於 &lt;i&gt;Frontiers in Plant Science&lt;/i&gt; 發表評論：&lt;a href=&quot;https://doi.org/10.3389/fpls.2026.1905753&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot; class=&quot;doi-link&quot;&gt;Lipid regulation in plants: a spatiotemporal approach to environmental stress adaptation&lt;/a&gt;（Cho &amp; Lin）。">New editorial in <i>Frontiers in Plant Science</i>:<a href="https://doi.org/10.3389/fpls.2026.1905753" target="_blank" rel="noopener noreferrer" class="doi-link">Lipid regulation in plants: a spatiotemporal approach to environmental stress adaptation</a> (Cho &amp; Lin).</dd>
     <dt data-en="1 July 2026" data-zh="2026 年 7 月 1 日">1 July 2026</dt>
     <dd data-en="Lab established at the Bachelor Program of Biotechnology and Food Nutrition, National Taiwan University." data-zh="實驗室於國立臺灣大學生物科技與食品營養學士學位學程成立。">Lab established at the Bachelor Program of Biotechnology and Food Nutrition, National Taiwan University.</dd>
   </dl>
@@ -806,7 +802,7 @@ footer::before{top:0}
 </section>
 <!-- RESEARCH -->
 <span id="research" class="section-anchor"></span>
-<section class="page-section tone-green" aria-label="Research">
+<section class="page-section" aria-label="Research">
   <div class="sl" data-en="Research" data-zh="研究">Research</div>
   <h2 data-en="Research at Cho Lab" data-zh="本實驗室研究方向">Research at Cho Lab</h2>
   <p data-en="The lab aims to understand how proteostasis is coordinated across organelles and developmental contexts to support growth and stress adaptation. We are particularly interested in how translational control, endoplasmic reticulum (ER) stress signaling, and lipid metabolism intersect to regulate cellular decision-making under environmental challenges." data-zh="本實驗室致力於理解跨胞器、跨發育情境下的蛋白質恆定如何協同支援植物生長與逆境調適。我們特別關注轉譯調控、內質網壓力訊號與脂質代謝如何在環境逆境下交織，共同決定細胞層級的調控決策。">The lab aims to understand how proteostasis is coordinated across organelles and developmental contexts to support growth and stress adaptation. We are particularly interested in how translational control, endoplasmic reticulum (ER) stress signaling, and lipid metabolism intersect to regulate cellular decision-making under environmental challenges.</p>
@@ -842,7 +838,7 @@ footer::before{top:0}
       <dt>2026</dt>
       <dd data-en-html="Panelist, Biotechnology roundtable · 2026 Agricultural Summit Taiwan&lt;em&gt;NTU College of Bioresources and Agriculture&lt;/em&gt;" data-zh-html="生物技術分組圓桌與談人 · 2026 Agricultural Summit Taiwan&lt;em&gt;臺大生物資源暨農學院&lt;/em&gt;">Panelist, Biotechnology roundtable · 2026 Agricultural Summit Taiwan<em>NTU College of Bioresources and Agriculture</em></dd>
       <dt>2026</dt>
-      <dd data-en-html="Editorial · Y. Cho*, Y.-C. Lin*. &lt;a href=&quot;https://doi.org/10.3389/fpls.2026.1905753&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot; class=&quot;doi-link&quot;&gt;Lipid regulation in plants: a spatiotemporal approach to environmental stress adaptation&lt;/a&gt;&lt;em&gt;&lt;i&gt;Frontiers in Plant Science&lt;/i&gt; 17: 1905753&lt;/em&gt;" data-zh-html="社論 · Y. Cho*, Y.-C. Lin*. &lt;a href=&quot;https://doi.org/10.3389/fpls.2026.1905753&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot; class=&quot;doi-link&quot;&gt;Lipid regulation in plants: a spatiotemporal approach to environmental stress adaptation&lt;/a&gt;&lt;em&gt;&lt;i&gt;Frontiers in Plant Science&lt;/i&gt; 17: 1905753&lt;/em&gt;">Editorial · Y. Cho*, Y.-C. Lin*. <a href="https://doi.org/10.3389/fpls.2026.1905753" target="_blank" rel="noopener noreferrer" class="doi-link">Lipid regulation in plants: a spatiotemporal approach to environmental stress adaptation</a><em><i>Frontiers in Plant Science</i> 17: 1905753</em></dd>
+      <dd data-en-html="Editorial · Y. Cho*, Y.-C. Lin*. &lt;a href=&quot;https://doi.org/10.3389/fpls.2026.1905753&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot; class=&quot;doi-link&quot;&gt;Lipid regulation in plants: a spatiotemporal approach to environmental stress adaptation&lt;/a&gt;&lt;em&gt;&lt;i&gt;Frontiers in Plant Science&lt;/i&gt; 17: 1905753&lt;/em&gt;" data-zh-html="評論 · Y. Cho*, Y.-C. Lin*. &lt;a href=&quot;https://doi.org/10.3389/fpls.2026.1905753&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot; class=&quot;doi-link&quot;&gt;Lipid regulation in plants: a spatiotemporal approach to environmental stress adaptation&lt;/a&gt;&lt;em&gt;&lt;i&gt;Frontiers in Plant Science&lt;/i&gt; 17: 1905753&lt;/em&gt;">Editorial · Y. Cho*, Y.-C. Lin*. <a href="https://doi.org/10.3389/fpls.2026.1905753" target="_blank" rel="noopener noreferrer" class="doi-link">Lipid regulation in plants: a spatiotemporal approach to environmental stress adaptation</a><em><i>Frontiers in Plant Science</i> 17: 1905753</em></dd>
       <dt>2026</dt>
       <dd data-en-html="&lt;a href=&quot;#about-pi&quot; class=&quot;doi-link&quot;&gt;Rising Star Scholar Chair&lt;/a&gt;&lt;em&gt;College of Bioresources and Agriculture, National Taiwan University&lt;/em&gt;" data-zh-html="&lt;a href=&quot;#about-pi&quot; class=&quot;doi-link&quot;&gt;新秀學者講座&lt;/a&gt;（Rising Star Scholar Chair）&lt;em&gt;國立臺灣大學生物資源暨農學院&lt;/em&gt;"><a href="#about-pi" class="doi-link">Rising Star Scholar Chair</a><em>College of Bioresources and Agriculture, National Taiwan University</em></dd>
       <dt>2026–2029</dt>
@@ -946,7 +942,7 @@ footer::before{top:0}
 </section>
 <!-- TEACHING -->
 <span id="teaching" class="section-anchor"></span>
-<section class="page-section tone-purple" aria-label="Teaching">
+<section class="page-section" aria-label="Teaching">
   <div class="sl" data-en="Teaching" data-zh="教學">Teaching</div>
   <h2 data-en="Courses at NTU" data-zh="授課課程">Courses at NTU</h2>
   <p data-en="From the 2026 fall semester (115-1), Ryan teaches the following courses at National Taiwan University, all entirely in English, and three new undergraduate courses start in spring 2027 (115-2). Outlines, weekly schedules, assessment, and lecture slides are on the course pages." data-zh="自 2026 年秋季學期（115-1）起，Ryan 於國立臺灣大學開授以下課程，皆全程以英語授課；2027 年春季學期（115-2）另新開三門大學部課程。課程大綱、每週進度、評量方式與投影片請見課程網站。">From the 2026 fall semester (115-1), Ryan teaches the following courses at National Taiwan University, all entirely in English, and three new undergraduate courses start in spring 2027 (115-2). Outlines, weekly schedules, assessment, and lecture slides are on the course pages.</p>
@@ -1116,7 +1112,7 @@ footer::before{top:0}
 </section>
 <!-- OUTREACH -->
 <span id="outreach" class="section-anchor"></span>
-<section class="page-section tone-orange" aria-label="Outreach">
+<section class="page-section" aria-label="Outreach">
   <div class="sl" data-en="Outreach" data-zh="科學推廣與服務">Outreach</div>
   <h2 data-en="Community service and science communication" data-zh="社群服務與科學傳播">Community service and science communication</h2>
   <p data-en="Beyond peer-reviewed research, Ryan contributes to plant biology community-building through talks, editorial service, science writing, and early-career mentoring." data-zh="在同行評審研究之外，Ryan 透過演講、編輯服務、科學寫作、與早期生涯指導，參與植物生物學社群的建設。">Beyond peer-reviewed research, Ryan contributes to plant biology community-building through talks, editorial service, science writing, and early-career mentoring.</p>
