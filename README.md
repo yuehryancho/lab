@@ -11,8 +11,19 @@ gallery/                 Lab life photos, numbered NN-short-name.webp
 og-card.jpg              link preview card (1200 × 630)
 favicon-*.png, apple-touch-icon.png
 CV_Yueh_Cho.pdf          linked from the page; replace the file, keep the name
-Lab_Intro_Yueh_Cho.pdf   lab introduction slides; same rule
+Lab_Intro_Yueh_Cho.pdf   lab introduction handout, English (built from lab-intro/)
+Lab_Intro_Yueh_Cho_ZH.pdf  the same handout in 中文
+lab-intro/               source of both handouts: en.html, zh.html, intro.css, img/, fonts/, build.js
 ```
+
+## Updating the lab introduction PDFs
+
+The two-page handouts are HTML printed to PDF, so edit the text rather than a slide file.
+
+1. Edit `lab-intro/en.html` and `lab-intro/zh.html` (shared layout in `intro.css`). Most of the text comes from the Join us section, so change both places together.
+2. From the repository root, run `node lab-intro/build.js`. It needs Playwright with Chromium, writes both PDFs to the repository root, and stops with an error if any page overflows A4.
+3. Chinese uses Noto Sans/Serif CJK TC when installed (Ubuntu: `fonts-noto-cjk`); otherwise Chromium falls back to a system font, so check the result. The Latin fonts are bundled in `lab-intro/fonts/` under the SIL Open Font License.
+4. The download buttons pick the file by language (`data-en-href` and `data-zh-href`), so keep both file names.
 
 ## Editing the bilingual text
 
