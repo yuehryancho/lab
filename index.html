@@ -1112,7 +1112,7 @@ footer::before{top:0}
 
   <div class="cta-row" style="margin-top:1.8rem">
     <a class="btn-p" href="mailto:yuehcho@ntu.edu.tw" data-en="Email to join" data-zh="來信申請">Email to join</a>
-    <a class="btn-o" href="Lab_Intro_Yueh_Cho.pdf" download data-en="Lab introduction (PDF)" data-zh="實驗室簡介（PDF）">Lab introduction (PDF)</a>
+    <a class="btn-o" href="Lab_Intro_Yueh_Cho.pdf" data-en-href="Lab_Intro_Yueh_Cho.pdf" data-zh-href="Lab_Intro_Yueh_Cho_ZH.pdf" download data-en="Lab introduction (PDF)" data-zh="實驗室簡介（PDF）">Lab introduction (PDF)</a>
   </div>
 </section>
 <!-- OUTREACH -->
@@ -1195,7 +1195,7 @@ footer::before{top:0}
     <iframe class="loc-map" src="https://maps.google.com/maps?q=No.81+Chang-Xing+St+Taipei&t=&z=16&ie=UTF8&iwloc=&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Lab location map"></iframe>
   </div>
 
-  <div class="cta-row" style="margin-top:1.5rem"><a class="btn-p" href="CV_Yueh_Cho.pdf" download data-en="Download CV (PDF)" data-zh="下載 CV（PDF）">Download CV (PDF)</a><a class="btn-o" href="Lab_Intro_Yueh_Cho.pdf" download data-en="Lab introduction (PDF)" data-zh="實驗室簡介（PDF）">Lab introduction (PDF)</a></div>
+  <div class="cta-row" style="margin-top:1.5rem"><a class="btn-p" href="CV_Yueh_Cho.pdf" download data-en="Download CV (PDF)" data-zh="下載 CV（PDF）">Download CV (PDF)</a><a class="btn-o" href="Lab_Intro_Yueh_Cho.pdf" data-en-href="Lab_Intro_Yueh_Cho.pdf" data-zh-href="Lab_Intro_Yueh_Cho_ZH.pdf" download data-en="Lab introduction (PDF)" data-zh="實驗室簡介（PDF）">Lab introduction (PDF)</a></div>
 </section>
 
 <footer>
@@ -1213,6 +1213,7 @@ footer::before{top:0}
     document.documentElement.lang=(L==='zh')?'zh-Hant':'en';
     document.querySelectorAll('[data-en][data-zh]').forEach(e=>{const t=e.getAttribute('data-'+L);if(t!==null)e.textContent=t;});
     document.querySelectorAll('[data-en-html][data-zh-html]').forEach(e=>{const h=e.getAttribute('data-'+L+'-html');if(h!==null)e.innerHTML=h;});
+    document.querySelectorAll('[data-en-href][data-zh-href]').forEach(e=>{e.setAttribute('href',e.getAttribute('data-'+L+'-href'));});
     btn.textContent=(L==='zh')?'EN':'中';
     btn.setAttribute('aria-label',(L==='zh')?'Switch to English':'切換到中文');
     localStorage.setItem('lang',L);
