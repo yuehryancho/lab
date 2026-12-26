@@ -214,12 +214,22 @@ p{font-size:14px;color:var(--mu);line-height:1.85;margin-bottom:.7rem}
 .pub:last-child{border-bottom:none}
 .pub em{color:var(--tx);font-style:normal;font-weight:500}
 .pub i{font-style:italic}
+.sel{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:.6rem}
+.sel-c{background:var(--bg2);border-radius:8px;padding:.9rem 1rem;border-top:2px solid var(--g);display:flex;flex-direction:column;gap:6px}
+.sel-tag{font-size:10px;text-transform:uppercase;letter-spacing:.1em;color:var(--gt);font-weight:500}
+.sel-t{font-size:13.5px;font-weight:500;line-height:1.45}
+.sel-ref{font-size:11.5px;color:var(--mu);line-height:1.5}
+.sel-ref em{font-style:normal}
+.sel-c p{font-size:13px;line-height:1.65;margin:0}
+@media(max-width:640px){.sel{grid-template-columns:1fr}}
 a.doi-link{color:var(--tx);text-decoration:none;border-bottom:1px solid var(--bd);transition:border-color .2s,color .2s}
 a.doi-link:hover{color:var(--gt);border-bottom-color:var(--g)}
 
 /* OUTREACH */
 .out-item{padding:9px 0;border-bottom:.5px solid var(--bd);font-size:13px;color:var(--mu);line-height:1.6}
 .out-item:last-child{border-bottom:none}
+.collab-list{font-size:13.5px;line-height:1.7;margin:0 0 .6rem 1.1rem;padding:0}
+.collab-list li{margin-bottom:2px}
 .out-item strong{color:var(--tx);font-weight:500}
 .out-section{margin-top:1.5rem}
 /* Teaching: course lists beside the course tree image */
@@ -399,6 +409,7 @@ footer::before{top:0}
     <li><a href="#people" data-en="People" data-zh="成員">People</a></li>
     <li><a href="#lab-life" data-en="Lab Life" data-zh="實驗室生活">Lab Life</a></li>
     <li><a href="#research" data-en="Research" data-zh="研究">Research</a></li>
+    <li><a href="#publications" data-en="Publications" data-zh="論文">Publications</a></li>
     <li><a href="#teaching" data-en="Teaching" data-zh="教學">Teaching</a></li>
     <li><a href="#join" data-en="Join us" data-zh="加入我們">Join us</a></li>
     <li><a href="#outreach" data-en="Outreach" data-zh="推廣">Outreach</a></li>
@@ -833,6 +844,39 @@ footer::before{top:0}
     </div>
   </div>
 
+  <!-- SELECTED PAPERS: four representative papers with a plain-language summary; full lists follow -->
+  <span id="publications" class="section-anchor"></span>
+  <div style="margin-top:2.5rem">
+    <div class="sl" data-en="Selected papers" data-zh="代表論文">Selected papers</div>
+    <p style="font-size:13px" data-en="Four papers that show the three lines the lab builds on: translation, ER stress signaling, and ER lipids. Full lists follow below." data-zh="四篇代表實驗室三條研究主軸（轉譯、內質網壓力訊號、內質網脂質）的論文，完整列表在下方。">Four papers that show the three lines the lab builds on: translation, ER stress signaling, and ER lipids. Full lists follow below.</p>
+    <div class="sel">
+    <article class="sel-c">
+      <div class="sel-tag" data-en="Translational control" data-zh="轉譯調控">Translational control</div>
+      <a href="https://doi.org/10.1111/pce.70426" target="_blank" rel="noopener noreferrer" class="doi-link sel-t">Fully tunable phosphorylation of RPS6A ensures the successful development of Arabidopsis seedlings.</a>
+      <div class="sel-ref"><em>Y. Cho, G.-H. Chen, S.-H. Wu*</em> · <i>Plant, Cell &amp; Environment</i> 2026</div>
+      <p data-en-html="Seedlings speed up protein synthesis when they first see light. We identified the ribosomal protein S6A sites that light phosphorylates in sequence, and showed that locking them either on or off lowers translation capacity and photosynthetic protein levels." data-zh-html="幼苗第一次見光時會加快蛋白質合成。我們找出光照下依序被磷酸化的核糖體蛋白 S6A 位點，並證明把這些位點鎖在開或關任一狀態，都會降低轉譯能力與光合作用蛋白的量。">Seedlings speed up protein synthesis when they first see light. We identified the ribosomal protein S6A sites that light phosphorylates in sequence, and showed that locking them either on or off lowers translation capacity and photosynthetic protein levels.</p>
+    </article>
+    <article class="sel-c">
+      <div class="sel-tag" data-en="G proteins and ER stress" data-zh="G 蛋白與內質網壓力">G proteins and ER stress</div>
+      <a href="https://doi.org/10.1111/pce.70220" target="_blank" rel="noopener noreferrer" class="doi-link sel-t">Arabidopsis heterotrimeric G beta variants shape plant development and modulate responses to ER stress and salt stress.</a>
+      <div class="sel-ref"><em>Y. Cho*</em> · <i>Plant, Cell &amp; Environment</i> 2026</div>
+      <p data-en-html="&lt;i&gt;Arabidopsis&lt;/i&gt; has a single G-protein β gene, &lt;i&gt;AGB1&lt;/i&gt;. Alternative splicing turns it into four isoforms with distinct jobs: one moves to the nucleus and eases early ER damage, another helps seedlings survive salt. Splicing, not gene duplication, expands the possible Gβγ pairs from three to twelve." data-zh-html="阿拉伯芥只有一個 G 蛋白 β 次單元基因 &lt;i&gt;AGB1&lt;/i&gt;。選擇性剪接產生四種分工不同的異構體：其中一種進入細胞核、減輕早期內質網損傷，另一種提升幼苗在鹽逆境下的存活。靠剪接而非基因複製，可能的 Gβγ 組合從 3 種增加到 12 種。"><i>Arabidopsis</i> has a single G-protein β gene, <i>AGB1</i>. Alternative splicing turns it into four isoforms with distinct jobs: one moves to the nucleus and eases early ER damage, another helps seedlings survive salt. Splicing, not gene duplication, expands the possible Gβγ pairs from three to twelve.</p>
+    </article>
+    <article class="sel-c">
+      <div class="sel-tag" data-en="Salt stress and the UPR" data-zh="鹽逆境與未折疊蛋白反應">Salt stress and the UPR</div>
+      <a href="https://doi.org/10.1186/s12870-024-05296-x" target="_blank" rel="noopener noreferrer" class="doi-link sel-t">Arabidopsis AGB1 participates in salinity response through bZIP17-mediated unfolded protein response.</a>
+      <div class="sel-ref"><em>Y. Cho*</em> · <i>BMC Plant Biology</i> 2024</div>
+      <p data-en-html="Under high salt, AGB1 moves into the nucleus and is needed for the ER-anchored transcription factor bZIP17 to reach the nucleus and switch on salt-responsive genes. The work ties a G-protein subunit to the plant unfolded protein response." data-zh-html="高鹽下 AGB1 會進入細胞核，並且是錨定在內質網上的轉錄因子 bZIP17 進入細胞核、啟動鹽逆境反應基因所必需。這項研究把 G 蛋白次單元與植物的未折疊蛋白反應連在一起。">Under high salt, AGB1 moves into the nucleus and is needed for the ER-anchored transcription factor bZIP17 to reach the nucleus and switch on salt-responsive genes. The work ties a G-protein subunit to the plant unfolded protein response.</p>
+    </article>
+    <article class="sel-c">
+      <div class="sel-tag" data-en="ER lipids and flowering" data-zh="內質網脂質與開花">ER lipids and flowering</div>
+      <a href="https://doi.org/10.1093/jxb/erx095" target="_blank" rel="noopener noreferrer" class="doi-link sel-t">Arabidopsis dolichol kinase AtDOK1 is involved in flowering time control.</a>
+      <div class="sel-ref"><em>Y. Cho, C.-Y. Yu, Y. Nakamura, K. Kanehara*</em> · <i>Journal of Experimental Botany</i> 2017</div>
+      <p data-en-html="Dolichol carries the sugar chains for N-glycosylation in the ER. Knocking down the ER dolichol kinase DOK1 made plants flower early with no obvious defect in leaves or roots, linking an ER lipid enzyme active in meristems to flowering time." data-zh-html="多萜醇（dolichol）在內質網中攜帶 N-醣基化所需的糖鏈。降低內質網多萜醇激酶 DOK1 的表現後，植物提早開花，營養生長卻沒有明顯缺陷，顯示這個在分生組織高度表現的脂質酵素參與開花時間調控。">Dolichol carries the sugar chains for N-glycosylation in the ER. Knocking down the ER dolichol kinase DOK1 made plants flower early with no obvious defect in leaves or roots, linking an ER lipid enzyme active in meristems to flowering time.</p>
+    </article>
+    </div>
+  </div>
+
   <!-- CHO LAB AT NTU: add NTU-affiliated papers and preprints here, newest first -->
   <div style="margin-top:2.5rem">
     <div class="sl" data-en="Cho lab at NTU (since July 2026)" data-zh="Cho 實驗室在臺大（2026 年 7 月起）">Cho lab at NTU (since July 2026)</div>
@@ -1030,6 +1074,7 @@ footer::before{top:0}
   <div class="opportunity">
     <h3 data-en="Master&#x27;s student" data-zh="碩士班學生">Master's student</h3>
     <p data-en="Apply through the Institute of Biotechnology, NTU (recommendation route in autumn, examination route in spring). Email me before you apply so we can talk about research fit. Stipends are supported by faculty grants." data-zh="經由臺大生物科技研究所入學（秋季甄試、春季考試）。申請前請先來信，一起聊聊研究方向是否適合。助學金由教師研究計畫支持。">Apply through the Institute of Biotechnology, NTU (recommendation route in autumn, examination route in spring). Email me before you apply so we can talk about research fit. Stipends are supported by faculty grants.</p>
+    <p data-en-html="Thesis projects start in &lt;i&gt;Arabidopsis&lt;/i&gt;; work in the red alga &lt;i&gt;C. merolae&lt;/i&gt; is an optional, exploratory direction." data-zh-html="碩士論文題目從阿拉伯芥起步；溫泉紅藻（&lt;i&gt;C. merolae&lt;/i&gt;）題目屬於自由選擇的探索方向。">Thesis projects start in <i>Arabidopsis</i>; work in the red alga <i>C. merolae</i> is an optional, exploratory direction.</p>
   </div>
   <div class="opportunity">
     <h3 data-en="Undergraduate researcher (專題生)" data-zh="大學部專題生">Undergraduate researcher (專題生)</h3>
@@ -1174,6 +1219,9 @@ footer::before{top:0}
   
   <div class="sl" style="margin-top:1.8rem" data-en="For prospective students" data-zh="給潛在學生">For prospective students</div>
   <p style="font-size:13.5px" data-en-html="Interested in joining? Start with &lt;a href=&quot;#join&quot; class=&quot;doi-link&quot;&gt;Join us&lt;/a&gt; for projects, expectations, and how to apply. Then email Dr. Yueh Cho at &lt;strong&gt;yuehcho@ntu.edu.tw&lt;/strong&gt; with your CV and a few lines on your research interests." data-zh-html="想加入實驗室嗎?請先看&lt;a href=&quot;#join&quot; class=&quot;doi-link&quot;&gt;加入我們&lt;/a&gt;，了解專題、合作方式與申請流程，再寄信至 Dr. Yueh Cho &lt;strong&gt;yuehcho@ntu.edu.tw&lt;/strong&gt;，附上 CV 與研究興趣說明。">Interested in joining? Start with <a href="#join" class="doi-link">Join us</a> for projects, expectations, and how to apply. Then email Dr. Yueh Cho at <strong>yuehcho@ntu.edu.tw</strong> with your CV and a few lines on your research interests.</p>
+
+  <div class="sl" style="margin-top:1.8rem" data-en="For collaborators" data-zh="給合作者">For collaborators</div>
+  <div data-en-html="&lt;p style=&quot;font-size:13.5px;margin-bottom:.4rem&quot;&gt;The lab runs three platforms that partners can use in joint projects:&lt;/p&gt;&lt;ul class=&quot;collab-list&quot;&gt;&lt;li&gt;&lt;strong&gt;Polysome profiling&lt;/strong&gt;, to see how actively cells translate their mRNAs.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Ribo-seq and Disome-seq&lt;/strong&gt;, to map where ribosomes pause and collide across the transcriptome.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Salt and ER stress phenotyping in &lt;i&gt;Arabidopsis&lt;/i&gt;&lt;/strong&gt;, including mutant lines.&lt;/li&gt;&lt;/ul&gt;&lt;p style=&quot;font-size:13.5px&quot;&gt;The areas where we look for partners are listed under &lt;a href=&quot;#outreach&quot; class=&quot;doi-link&quot;&gt;Outreach&lt;/a&gt;. Email &lt;strong&gt;yuehcho@ntu.edu.tw&lt;/strong&gt; with a few lines on the question you have in mind.&lt;/p&gt;" data-zh-html="&lt;p style=&quot;font-size:13.5px;margin-bottom:.4rem&quot;&gt;實驗室有三個平台可用於合作計畫：&lt;/p&gt;&lt;ul class=&quot;collab-list&quot;&gt;&lt;li&gt;&lt;strong&gt;多核糖體圖譜（polysome profiling）&lt;/strong&gt;，看細胞轉譯 mRNA 的活躍程度。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Ribo-seq 與 Disome-seq&lt;/strong&gt;，在全轉錄體尺度找出核糖體停頓與碰撞的位置。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;阿拉伯芥鹽逆境與內質網壓力表型分析&lt;/strong&gt;，包含突變株資源。&lt;/li&gt;&lt;/ul&gt;&lt;p style=&quot;font-size:13.5px&quot;&gt;我們希望合作的領域列在&lt;a href=&quot;#outreach&quot; class=&quot;doi-link&quot;&gt;推廣&lt;/a&gt;。歡迎寄信到 &lt;strong&gt;yuehcho@ntu.edu.tw&lt;/strong&gt;，用幾句話說明你想合作的問題。&lt;/p&gt;"><p style="font-size:13.5px;margin-bottom:.4rem">The lab runs three platforms that partners can use in joint projects:</p><ul class="collab-list"><li><strong>Polysome profiling</strong>, to see how actively cells translate their mRNAs.</li><li><strong>Ribo-seq and Disome-seq</strong>, to map where ribosomes pause and collide across the transcriptome.</li><li><strong>Salt and ER stress phenotyping in <i>Arabidopsis</i></strong>, including mutant lines.</li></ul><p style="font-size:13.5px">The areas where we look for partners are listed under <a href="#outreach" class="doi-link">Outreach</a>. Email <strong>yuehcho@ntu.edu.tw</strong> with a few lines on the question you have in mind.</p></div>
 
   <div class="sl" style="margin-top:1.8rem" data-en="Contact details" data-zh="聯絡資訊">Contact details</div>
   <div class="contact-grid">
