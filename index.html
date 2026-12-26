@@ -214,14 +214,14 @@ p{font-size:14px;color:var(--mu);line-height:1.85;margin-bottom:.7rem}
 .pub:last-child{border-bottom:none}
 .pub em{color:var(--tx);font-style:normal;font-weight:500}
 .pub i{font-style:italic}
-.sel{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:.6rem}
+.sel{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:.6rem}
 .sel-c{background:var(--bg2);border-radius:8px;padding:.9rem 1rem;border-top:2px solid var(--g);display:flex;flex-direction:column;gap:6px}
 .sel-tag{font-size:10px;text-transform:uppercase;letter-spacing:.1em;color:var(--gt);font-weight:500}
 .sel-t{font-size:13.5px;font-weight:500;line-height:1.45}
 .sel-ref{font-size:11.5px;color:var(--mu);line-height:1.5}
 .sel-ref em{font-style:normal}
 .sel-c p{font-size:13px;line-height:1.65;margin:0}
-@media(max-width:640px){.sel{grid-template-columns:1fr}}
+@media(max-width:900px){.sel{grid-template-columns:1fr}}
 a.doi-link{color:var(--tx);text-decoration:none;border-bottom:1px solid var(--bd);transition:border-color .2s,color .2s}
 a.doi-link:hover{color:var(--gt);border-bottom-color:var(--g)}
 
@@ -844,18 +844,12 @@ footer::before{top:0}
     </div>
   </div>
 
-  <!-- SELECTED PAPERS: four representative papers with a plain-language summary; full lists follow -->
+  <!-- SELECTED PAPERS: representative papers with a plain-language summary; full lists follow -->
   <span id="publications" class="section-anchor"></span>
   <div style="margin-top:2.5rem">
     <div class="sl" data-en="Selected papers" data-zh="代表論文">Selected papers</div>
-    <p style="font-size:13px" data-en="Four papers that show the three lines the lab builds on: translation, ER stress signaling, and ER lipids. Full lists follow below." data-zh="四篇代表實驗室三條研究主軸（轉譯、內質網壓力訊號、內質網脂質）的論文，完整列表在下方。">Four papers that show the three lines the lab builds on: translation, ER stress signaling, and ER lipids. Full lists follow below.</p>
+    <p style="font-size:13px" data-en="Three papers behind the lab&#x27;s work on ER stress signaling and ER lipids. Full lists follow below." data-zh="三篇奠定實驗室內質網壓力訊號與內質網脂質研究的論文，完整列表在下方。">Three papers behind the lab's work on ER stress signaling and ER lipids. Full lists follow below.</p>
     <div class="sel">
-    <article class="sel-c">
-      <div class="sel-tag" data-en="Translational control" data-zh="轉譯調控">Translational control</div>
-      <a href="https://doi.org/10.1111/pce.70426" target="_blank" rel="noopener noreferrer" class="doi-link sel-t">Fully tunable phosphorylation of RPS6A ensures the successful development of Arabidopsis seedlings.</a>
-      <div class="sel-ref"><em>Y. Cho, G.-H. Chen, S.-H. Wu*</em> · <i>Plant, Cell &amp; Environment</i> 2026</div>
-      <p data-en-html="Seedlings speed up protein synthesis when they first see light. We identified the ribosomal protein S6A sites that light phosphorylates in sequence, and showed that locking them either on or off lowers translation capacity and photosynthetic protein levels." data-zh-html="幼苗第一次見光時會加快蛋白質合成。我們找出光照下依序被磷酸化的核糖體蛋白 S6A 位點，並證明把這些位點鎖在開或關任一狀態，都會降低轉譯能力與光合作用蛋白的量。">Seedlings speed up protein synthesis when they first see light. We identified the ribosomal protein S6A sites that light phosphorylates in sequence, and showed that locking them either on or off lowers translation capacity and photosynthetic protein levels.</p>
-    </article>
     <article class="sel-c">
       <div class="sel-tag" data-en="G proteins and ER stress" data-zh="G 蛋白與內質網壓力">G proteins and ER stress</div>
       <a href="https://doi.org/10.1111/pce.70220" target="_blank" rel="noopener noreferrer" class="doi-link sel-t">Arabidopsis heterotrimeric G beta variants shape plant development and modulate responses to ER stress and salt stress.</a>
