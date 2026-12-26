@@ -214,6 +214,16 @@ p{font-size:14px;color:var(--mu);line-height:1.85;margin-bottom:.7rem}
 .pub:last-child{border-bottom:none}
 .pub em{color:var(--tx);font-style:normal;font-weight:500}
 .pub i{font-style:italic}
+.sys-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:.4rem 0 1.6rem}
+.sys-fig{margin:0;display:flex;flex-direction:column;gap:8px}
+.sys-fig img{width:100%;height:auto;aspect-ratio:740/527;object-fit:cover;border-radius:10px;display:block;background:var(--bg2)}
+.sys-fig figcaption,.join-fig figcaption{font-size:12.5px;line-height:1.55;color:var(--mu)}
+.sys-fig figcaption strong{color:var(--tx);font-weight:500}
+.join-intro{display:grid;grid-template-columns:minmax(0,600px) 260px;gap:48px;align-items:center;justify-content:start}
+.join-intro p{max-width:68ch;margin-top:0}
+.join-fig{margin:0;display:flex;flex-direction:column;gap:8px}
+.join-fig img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:10px;display:block}
+@media(max-width:700px){.sys-pair,.join-intro{grid-template-columns:1fr}.join-fig{max-width:360px}}
 .sel{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:.6rem}
 .sel-c{background:var(--bg2);border-radius:8px;padding:.9rem 1rem;border-top:2px solid var(--g);display:flex;flex-direction:column;gap:6px}
 .sel-tag{font-size:10px;text-transform:uppercase;letter-spacing:.1em;color:var(--gt);font-weight:500}
@@ -824,6 +834,12 @@ footer::before{top:0}
   <p data-en="The lab aims to understand how proteostasis is coordinated across organelles and developmental contexts to support growth and stress adaptation. We are particularly interested in how translational control, endoplasmic reticulum (ER) stress signaling, and lipid metabolism intersect to regulate cellular decision-making under environmental challenges." data-zh="本實驗室致力於理解跨胞器、跨發育情境下的蛋白質恆定如何協同支援植物生長與逆境調適。我們特別關注轉譯調控、內質網壓力訊號與脂質代謝如何在環境逆境下交織，共同決定細胞層級的調控決策。">The lab aims to understand how proteostasis is coordinated across organelles and developmental contexts to support growth and stress adaptation. We are particularly interested in how translational control, endoplasmic reticulum (ER) stress signaling, and lipid metabolism intersect to regulate cellular decision-making under environmental challenges.</p>
   <p data-en-html="Rather than treating these processes as isolated pathways, our work approaches proteostasis as an integrated, multi-scale system linking ribosome behavior, membrane dynamics, and organismal phenotypes. The lab works mainly in &lt;i&gt;Arabidopsis thaliana&lt;/i&gt;, established for developmental and physiological readouts, and is establishing &lt;i&gt;Cyanidioschyzon merolae&lt;/i&gt;, a minimal eukaryote whose single-copy organelles offer unmatched resolution for quantitative organelle proteostasis." data-zh-html="我們不把這些過程視為獨立路徑，而是把蛋白質恆定當成一個整合性的多尺度系統，連結核糖體行為、膜動態與個體表型。實驗室以&lt;i&gt;阿拉伯芥&lt;/i&gt;為主要模式，提供發育與生理表型的成熟讀值；同時正在建立 &lt;i&gt;Cyanidioschyzon merolae&lt;/i&gt;，這種極簡真核生物的單套胞器，可提供量化胞器蛋白質恆定的絕佳解析度。">Rather than treating these processes as isolated pathways, our work approaches proteostasis as an integrated, multi-scale system linking ribosome behavior, membrane dynamics, and organismal phenotypes. The lab works mainly in <i>Arabidopsis thaliana</i>, established for developmental and physiological readouts, and is establishing <i>Cyanidioschyzon merolae</i>, a minimal eukaryote whose single-copy organelles offer unmatched resolution for quantitative organelle proteostasis.</p>
 
+  <div class="sl" style="margin-top:2rem" data-en="Model systems" data-zh="模式系統">Model systems</div>
+  <div class="sys-pair">
+    <figure class="sys-fig"><img src="gallery/10-salt-stress-seedlings.webp" alt="Young Arabidopsis seedlings on a plate under severe salt stress" width="1000" height="1000" loading="lazy" decoding="async"><figcaption data-en-html="&lt;strong&gt;&lt;i&gt;Arabidopsis thaliana&lt;/i&gt;&lt;/strong&gt; · the main system, for development and stress physiology. Seedlings on a salt-stress plate." data-zh-html="&lt;strong&gt;阿拉伯芥&lt;/strong&gt; · 主要系統，用於發育與逆境生理。照片為鹽逆境培養皿上的幼苗。"><strong><i>Arabidopsis thaliana</i></strong> · the main system, for development and stress physiology. Seedlings on a salt-stress plate.</figcaption></figure>
+    <figure class="sys-fig"><img src="gallery/05-cmerolae-tem.webp" alt="Transmission electron micrograph of Cyanidioschyzon merolae cells" width="740" height="527" loading="lazy" decoding="async"><figcaption data-en-html="&lt;strong&gt;&lt;i&gt;Cyanidioschyzon merolae&lt;/i&gt;&lt;/strong&gt; · being established. A red alga from hot acidic springs (42–56 °C, pH 1.5–2.5) with one copy of each major organelle. Electron micrograph." data-zh-html="&lt;strong&gt;溫泉紅藻 &lt;i&gt;C. merolae&lt;/i&gt;&lt;/strong&gt; · 建立中。生長於高溫酸性溫泉（42–56 °C、pH 1.5–2.5），主要胞器各只有一個。電子顯微鏡影像。"><strong><i>Cyanidioschyzon merolae</i></strong> · being established. A red alga from hot acidic springs (42–56 °C, pH 1.5–2.5) with one copy of each major organelle. Electron micrograph.</figcaption></figure>
+  </div>
+
   <div style="margin-top:2rem">
     <div class="sl" data-en="Ongoing research themes" data-zh="現行研究主題">Ongoing research themes</div>
     <div class="theme-block" id="theme-1">
@@ -1023,7 +1039,10 @@ footer::before{top:0}
 <section class="page-section" aria-label="Join us">
   <div class="sl" data-en="Join us" data-zh="加入我們">Join us</div>
   <h2 data-en="Joining the Cho lab" data-zh="加入 Cho 實驗室">Joining the Cho lab</h2>
-  <p style="max-width:68ch" data-en-html="What to know before you email: what you&#x27;ll learn, what a project looks like, how we work together, and what happens in your first weeks. International students are welcome. Questions are always welcome at &lt;strong&gt;yuehcho@ntu.edu.tw&lt;/strong&gt;." data-zh-html="寄信之前想知道的事都在這裡：你會學到什麼、專題長什麼樣子、我們怎麼合作，以及剛加入的前幾週要做什麼。歡迎國際學生加入。任何問題都歡迎來信 &lt;strong&gt;yuehcho@ntu.edu.tw&lt;/strong&gt;。">What to know before you email: what you'll learn, what a project looks like, how we work together, and what happens in your first weeks. International students are welcome. Questions are always welcome at <strong>yuehcho@ntu.edu.tw</strong>.</p>
+  <div class="join-intro">
+    <p data-en-html="What to know before you email: what you&#x27;ll learn, what a project looks like, how we work together, and what happens in your first weeks. International students are welcome. Questions are always welcome at &lt;strong&gt;yuehcho@ntu.edu.tw&lt;/strong&gt;." data-zh-html="寄信之前想知道的事都在這裡：你會學到什麼、專題長什麼樣子、我們怎麼合作，以及剛加入的前幾週要做什麼。歡迎國際學生加入。任何問題都歡迎來信 &lt;strong&gt;yuehcho@ntu.edu.tw&lt;/strong&gt;。">What to know before you email: what you'll learn, what a project looks like, how we work together, and what happens in your first weeks. International students are welcome. Questions are always welcome at <strong>yuehcho@ntu.edu.tw</strong>.</p>
+    <figure class="join-fig"><img src="gallery/18-at-the-bench.webp" alt="At the bench: casting a gel" width="1000" height="1000" loading="lazy" decoding="async"><figcaption data-en-html="At the bench: casting a gel, one of the first skills you learn here." data-zh-html="在實驗桌前灌膠：你在這裡最先學到的技能之一。">At the bench: casting a gel, one of the first skills you learn here.</figcaption></figure>
+  </div>
 
   <div class="sl" style="margin-top:2rem" data-en="What you&#x27;ll learn here" data-zh="在這裡你會學到什麼">What you'll learn here</div>
   <div class="skill-grid">
